@@ -1,0 +1,13 @@
+#ifndef __CASEDISPATCHERDEFINE_H__
+#define __CASEDISPATCHERDEFINE_H__
+
+#include "macro.h"
+#include <stdint.h>
+
+#ifdef _CASE_DISPATCHER_API_EXPORT
+#define CASE_DISPATCHER_API_EXPORT API_EXPORT
+#else
+#define CASE_DISPATCHER_API_EXPORT
+#endif
+
+#endif // __CASEDISPATCHERDEFINE_H__
